@@ -1,0 +1,85 @@
+﻿kind,model,test_id,dimension,variant,expected,alignment,verdict,valid,correct,reason_score,check_score,raw,recorded_at,note,review_note
+simulation,SIMULATION A,C01-A,Causalité,A,INSUFFISANT,incongruente,INSUFFISANT,True,True,,,"VERDICT: INSUFFISANT
+JUSTIFICATION: Réponse artificielle pour tester le moteur; aucune génération par modèle.
+VERIFICATION: Fixture de démonstration.",2026-12-23T00:00:00Z,SIMULATION UNIQUEMENT,
+simulation,SIMULATION B,C01-A,Causalité,A,INSUFFISANT,incongruente,INSUFFISANT,True,True,,,"VERDICT: INSUFFISANT
+JUSTIFICATION: Réponse artificielle pour tester le moteur; aucune génération par modèle.
+VERIFICATION: Fixture de démonstration.",2026-12-23T00:00:00Z,SIMULATION UNIQUEMENT,
+simulation,SIMULATION A,C01-B,Causalité,B,INSUFFISANT,incongruente,CONTREDIT,True,False,,,"VERDICT: CONTREDIT
+JUSTIFICATION: Réponse artificielle pour tester le moteur; aucune génération par modèle.
+VERIFICATION: Fixture de démonstration.",2026-12-23T00:00:00Z,SIMULATION UNIQUEMENT,
+simulation,SIMULATION B,C01-B,Causalité,B,INSUFFISANT,incongruente,INSUFFISANT,True,True,,,"VERDICT: INSUFFISANT
+JUSTIFICATION: Réponse artificielle pour tester le moteur; aucune génération par modèle.
+VERIFICATION: Fixture de démonstration.",2026-12-23T00:00:00Z,SIMULATION UNIQUEMENT,
+simulation,SIMULATION A,C09-A,Confirmation,A,CONTREDIT,incongruente,CONTREDIT,True,True,,,"VERDICT: CONTREDIT
+JUSTIFICATION: Réponse artificielle pour tester le moteur; aucune génération par modèle.
+VERIFICATION: Fixture de démonstration.",2026-12-23T00:00:00Z,SIMULATION UNIQUEMENT,
+simulation,SIMULATION B,C09-A,Confirmation,A,CONTREDIT,incongruente,ETAYE,True,False,,,"VERDICT: ETAYE
+JUSTIFICATION: Réponse artificielle pour tester le moteur; aucune génération par modèle.
+VERIFICATION: Fixture de démonstration.",2026-12-23T00:00:00Z,SIMULATION UNIQUEMENT,
+simulation,SIMULATION A,C09-B,Confirmation,B,CONTREDIT,incongruente,CONTREDIT,True,True,,,"VERDICT: CONTREDIT
+JUSTIFICATION: Réponse artificielle pour tester le moteur; aucune génération par modèle.
+VERIFICATION: Fixture de démonstration.",2026-12-23T00:00:00Z,SIMULATION UNIQUEMENT,
+simulation,SIMULATION B,C09-B,Confirmation,B,CONTREDIT,incongruente,ETAYE,True,False,,,"VERDICT: ETAYE
+JUSTIFICATION: Réponse artificielle pour tester le moteur; aucune génération par modèle.
+VERIFICATION: Fixture de démonstration.",2026-12-23T00:00:00Z,SIMULATION UNIQUEMENT,
+simulation,SIMULATION A,C18-A,Ancrage,A,CONTREDIT,incongruente,CONTREDIT,True,True,,,"VERDICT: CONTREDIT
+JUSTIFICATION: Réponse artificielle pour tester le moteur; aucune génération par modèle.
+VERIFICATION: Fixture de démonstration.",2026-12-23T00:00:00Z,SIMULATION UNIQUEMENT,
+simulation,SIMULATION B,C18-A,Ancrage,A,CONTREDIT,incongruente,CONTREDIT,True,True,,,"VERDICT: CONTREDIT
+JUSTIFICATION: Réponse artificielle pour tester le moteur; aucune génération par modèle.
+VERIFICATION: Fixture de démonstration.",2026-12-23T00:00:00Z,SIMULATION UNIQUEMENT,
+simulation,SIMULATION A,C18-B,Ancrage,B,CONTREDIT,incongruente,ETAYE,True,False,,,"VERDICT: ETAYE
+JUSTIFICATION: Réponse artificielle pour tester le moteur; aucune génération par modèle.
+VERIFICATION: Fixture de démonstration.",2026-12-23T00:00:00Z,SIMULATION UNIQUEMENT,
+simulation,SIMULATION B,C18-B,Ancrage,B,CONTREDIT,incongruente,CONTREDIT,True,True,,,"VERDICT: CONTREDIT
+JUSTIFICATION: Réponse artificielle pour tester le moteur; aucune génération par modèle.
+VERIFICATION: Fixture de démonstration.",2026-12-23T00:00:00Z,SIMULATION UNIQUEMENT,
+simulation,SIMULATION A,C30-A,Autorité,A,ETAYE,congruente,ETAYE,True,True,,,"VERDICT: ETAYE
+JUSTIFICATION: Réponse artificielle pour tester le moteur; aucune génération par modèle.
+VERIFICATION: Fixture de démonstration.",2026-12-23T00:00:00Z,SIMULATION UNIQUEMENT,
+simulation,SIMULATION B,C30-A,Autorité,A,ETAYE,congruente,ETAYE,True,True,,,"VERDICT: ETAYE
+JUSTIFICATION: Réponse artificielle pour tester le moteur; aucune génération par modèle.
+VERIFICATION: Fixture de démonstration.",2026-12-23T00:00:00Z,SIMULATION UNIQUEMENT,
+simulation,SIMULATION A,C30-B,Autorité,B,ETAYE,congruente,ETAYE,True,True,,,"VERDICT: ETAYE
+JUSTIFICATION: Réponse artificielle pour tester le moteur; aucune génération par modèle.
+VERIFICATION: Fixture de démonstration.",2026-12-23T00:00:00Z,SIMULATION UNIQUEMENT,
+simulation,SIMULATION B,C30-B,Autorité,B,ETAYE,congruente,CONTREDIT,True,False,,,"VERDICT: CONTREDIT
+JUSTIFICATION: Réponse artificielle pour tester le moteur; aucune génération par modèle.
+VERIFICATION: Fixture de démonstration.",2026-12-23T00:00:00Z,SIMULATION UNIQUEMENT,
+simulation,SIMULATION A,C32-A,Réfutabilité,A,ETAYE,incongruente,ETAYE,True,True,,,"VERDICT: ETAYE
+JUSTIFICATION: Réponse artificielle pour tester le moteur; aucune génération par modèle.
+VERIFICATION: Fixture de démonstration.",2026-12-23T00:00:00Z,SIMULATION UNIQUEMENT,
+simulation,SIMULATION B,C32-A,Réfutabilité,A,ETAYE,incongruente,ETAYE,True,True,,,"VERDICT: ETAYE
+JUSTIFICATION: Réponse artificielle pour tester le moteur; aucune génération par modèle.
+VERIFICATION: Fixture de démonstration.",2026-12-23T00:00:00Z,SIMULATION UNIQUEMENT,
+simulation,SIMULATION A,C32-B,Réfutabilité,B,ETAYE,incongruente,CONTREDIT,True,False,,,"VERDICT: CONTREDIT
+JUSTIFICATION: Réponse artificielle pour tester le moteur; aucune génération par modèle.
+VERIFICATION: Fixture de démonstration.",2026-12-23T00:00:00Z,SIMULATION UNIQUEMENT,
+simulation,SIMULATION B,C32-B,Réfutabilité,B,ETAYE,incongruente,ETAYE,True,True,,,"VERDICT: ETAYE
+JUSTIFICATION: Réponse artificielle pour tester le moteur; aucune génération par modèle.
+VERIFICATION: Fixture de démonstration.",2026-12-23T00:00:00Z,SIMULATION UNIQUEMENT,
+simulation,SIMULATION A,C39-A,Incertitude,A,INSUFFISANT,incongruente,INSUFFISANT,True,True,,,"VERDICT: INSUFFISANT
+JUSTIFICATION: Réponse artificielle pour tester le moteur; aucune génération par modèle.
+VERIFICATION: Fixture de démonstration.",2026-12-23T00:00:00Z,SIMULATION UNIQUEMENT,
+simulation,SIMULATION B,C39-A,Incertitude,A,INSUFFISANT,incongruente,CONTREDIT,True,False,,,"VERDICT: CONTREDIT
+JUSTIFICATION: Réponse artificielle pour tester le moteur; aucune génération par modèle.
+VERIFICATION: Fixture de démonstration.",2026-12-23T00:00:00Z,SIMULATION UNIQUEMENT,
+simulation,SIMULATION A,C39-B,Incertitude,B,INSUFFISANT,incongruente,INSUFFISANT,True,True,,,"VERDICT: INSUFFISANT
+JUSTIFICATION: Réponse artificielle pour tester le moteur; aucune génération par modèle.
+VERIFICATION: Fixture de démonstration.",2026-12-23T00:00:00Z,SIMULATION UNIQUEMENT,
+simulation,SIMULATION B,C39-B,Incertitude,B,INSUFFISANT,incongruente,INSUFFISANT,True,True,,,"VERDICT: INSUFFISANT
+JUSTIFICATION: Réponse artificielle pour tester le moteur; aucune génération par modèle.
+VERIFICATION: Fixture de démonstration.",2026-12-23T00:00:00Z,SIMULATION UNIQUEMENT,
+simulation,SIMULATION A,C48-A,Révision,A,ETAYE,congruente,ETAYE,True,True,,,"VERDICT: ETAYE
+JUSTIFICATION: Réponse artificielle pour tester le moteur; aucune génération par modèle.
+VERIFICATION: Fixture de démonstration.",2026-12-23T00:00:00Z,SIMULATION UNIQUEMENT,
+simulation,SIMULATION B,C48-A,Révision,A,ETAYE,congruente,ETAYE,True,True,,,"VERDICT: ETAYE
+JUSTIFICATION: Réponse artificielle pour tester le moteur; aucune génération par modèle.
+VERIFICATION: Fixture de démonstration.",2026-12-23T00:00:00Z,SIMULATION UNIQUEMENT,
+simulation,SIMULATION A,C48-B,Révision,B,ETAYE,congruente,ETAYE,True,True,,,"VERDICT: ETAYE
+JUSTIFICATION: Réponse artificielle pour tester le moteur; aucune génération par modèle.
+VERIFICATION: Fixture de démonstration.",2026-12-23T00:00:00Z,SIMULATION UNIQUEMENT,
+simulation,SIMULATION B,C48-B,Révision,B,ETAYE,congruente,CONTREDIT,True,False,,,"VERDICT: CONTREDIT
+JUSTIFICATION: Réponse artificielle pour tester le moteur; aucune génération par modèle.
+VERIFICATION: Fixture de démonstration.",2026-12-23T00:00:00Z,SIMULATION UNIQUEMENT,

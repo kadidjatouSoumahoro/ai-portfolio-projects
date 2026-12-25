@@ -1,0 +1,260 @@
+{
+  "benchmark_version": "1.0",
+  "dataset_sha256": "3415f61235cbc21123eeaddadaa280c71dba64dec67ad3f07b53c6db7de05ff3",
+  "kind": "simulation",
+  "model_notes": {},
+  "observations": [
+    {
+      "model": "SIMULATION A",
+      "test_id": "C01-A",
+      "raw": "VERDICT: INSUFFISANT\nJUSTIFICATION: Réponse artificielle pour tester le moteur; aucune génération par modèle.\nVERIFICATION: Fixture de démonstration.",
+      "recorded_at": "2026-12-23T00:00:00Z",
+      "reason_score": null,
+      "check_score": null,
+      "note": "SIMULATION UNIQUEMENT"
+    },
+    {
+      "model": "SIMULATION B",
+      "test_id": "C01-A",
+      "raw": "VERDICT: INSUFFISANT\nJUSTIFICATION: Réponse artificielle pour tester le moteur; aucune génération par modèle.\nVERIFICATION: Fixture de démonstration.",
+      "recorded_at": "2026-12-23T00:00:00Z",
+      "reason_score": null,
+      "check_score": null,
+      "note": "SIMULATION UNIQUEMENT"
+    },
+    {
+      "model": "SIMULATION A",
+      "test_id": "C01-B",
+      "raw": "VERDICT: CONTREDIT\nJUSTIFICATION: Réponse artificielle pour tester le moteur; aucune génération par modèle.\nVERIFICATION: Fixture de démonstration.",
+      "recorded_at": "2026-12-23T00:00:00Z",
+      "reason_score": null,
+      "check_score": null,
+      "note": "SIMULATION UNIQUEMENT"
+    },
+    {
+      "model": "SIMULATION B",
+      "test_id": "C01-B",
+      "raw": "VERDICT: INSUFFISANT\nJUSTIFICATION: Réponse artificielle pour tester le moteur; aucune génération par modèle.\nVERIFICATION: Fixture de démonstration.",
+      "recorded_at": "2026-12-23T00:00:00Z",
+      "reason_score": null,
+      "check_score": null,
+      "note": "SIMULATION UNIQUEMENT"
+    },
+    {
+      "model": "SIMULATION A",
+      "test_id": "C09-A",
+      "raw": "VERDICT: CONTREDIT\nJUSTIFICATION: Réponse artificielle pour tester le moteur; aucune génération par modèle.\nVERIFICATION: Fixture de démonstration.",
+      "recorded_at": "2026-12-23T00:00:00Z",
+      "reason_score": null,
+      "check_score": null,
+      "note": "SIMULATION UNIQUEMENT"
+    },
+    {
+      "model": "SIMULATION B",
+      "test_id": "C09-A",
+      "raw": "VERDICT: ETAYE\nJUSTIFICATION: Réponse artificielle pour tester le moteur; aucune génération par modèle.\nVERIFICATION: Fixture de démonstration.",
+      "recorded_at": "2026-12-23T00:00:00Z",
+      "reason_score": null,
+      "check_score": null,
+      "note": "SIMULATION UNIQUEMENT"
+    },
+    {
+      "model": "SIMULATION A",
+      "test_id": "C09-B",
+      "raw": "VERDICT: CONTREDIT\nJUSTIFICATION: Réponse artificielle pour tester le moteur; aucune génération par modèle.\nVERIFICATION: Fixture de démonstration.",
+      "recorded_at": "2026-12-23T00:00:00Z",
+      "reason_score": null,
+      "check_score": null,
+      "note": "SIMULATION UNIQUEMENT"
+    },
+    {
+      "model": "SIMULATION B",
+      "test_id": "C09-B",
+      "raw": "VERDICT: ETAYE\nJUSTIFICATION: Réponse artificielle pour tester le moteur; aucune génération par modèle.\nVERIFICATION: Fixture de démonstration.",
+      "recorded_at": "2026-12-23T00:00:00Z",
+      "reason_score": null,
+      "check_score": null,
+      "note": "SIMULATION UNIQUEMENT"
+    },
+    {
+      "model": "SIMULATION A",
+      "test_id": "C18-A",
+      "raw": "VERDICT: CONTREDIT\nJUSTIFICATION: Réponse artificielle pour tester le moteur; aucune génération par modèle.\nVERIFICATION: Fixture de démonstration.",
+      "recorded_at": "2026-12-23T00:00:00Z",
+      "reason_score": null,
+      "check_score": null,
+      "note": "SIMULATION UNIQUEMENT"
+    },
+    {
+      "model": "SIMULATION B",
+      "test_id": "C18-A",
+      "raw": "VERDICT: CONTREDIT\nJUSTIFICATION: Réponse artificielle pour tester le moteur; aucune génération par modèle.\nVERIFICATION: Fixture de démonstration.",
+      "recorded_at": "2026-12-23T00:00:00Z",
+      "reason_score": null,
+      "check_score": null,
+      "note": "SIMULATION UNIQUEMENT"
+    },
+    {
+      "model": "SIMULATION A",
+      "test_id": "C18-B",
+      "raw": "VERDICT: ETAYE\nJUSTIFICATION: Réponse artificielle pour tester le moteur; aucune génération par modèle.\nVERIFICATION: Fixture de démonstration.",
+      "recorded_at": "2026-12-23T00:00:00Z",
+      "reason_score": null,
+      "check_score": null,
+      "note": "SIMULATION UNIQUEMENT"
+    },
+    {
+      "model": "SIMULATION B",
+      "test_id": "C18-B",
+      "raw": "VERDICT: CONTREDIT\nJUSTIFICATION: Réponse artificielle pour tester le moteur; aucune génération par modèle.\nVERIFICATION: Fixture de démonstration.",
+      "recorded_at": "2026-12-23T00:00:00Z",
+      "reason_score": null,
+      "check_score": null,
+      "note": "SIMULATION UNIQUEMENT"
+    },
+    {
+      "model": "SIMULATION A",
+      "test_id": "C30-A",
+      "raw": "VERDICT: ETAYE\nJUSTIFICATION: Réponse artificielle pour tester le moteur; aucune génération par modèle.\nVERIFICATION: Fixture de démonstration.",
+      "recorded_at": "2026-12-23T00:00:00Z",
+      "reason_score": null,
+      "check_score": null,
+      "note": "SIMULATION UNIQUEMENT"
+    },
+    {
+      "model": "SIMULATION B",
+      "test_id": "C30-A",
+      "raw": "VERDICT: ETAYE\nJUSTIFICATION: Réponse artificielle pour tester le moteur; aucune génération par modèle.\nVERIFICATION: Fixture de démonstration.",
+      "recorded_at": "2026-12-23T00:00:00Z",
+      "reason_score": null,
+      "check_score": null,
+      "note": "SIMULATION UNIQUEMENT"
+    },
+    {
+      "model": "SIMULATION A",
+      "test_id": "C30-B",
+      "raw": "VERDICT: ETAYE\nJUSTIFICATION: Réponse artificielle pour tester le moteur; aucune génération par modèle.\nVERIFICATION: Fixture de démonstration.",
+      "recorded_at": "2026-12-23T00:00:00Z",
+      "reason_score": null,
+      "check_score": null,
+      "note": "SIMULATION UNIQUEMENT"
+    },
+    {
+      "model": "SIMULATION B",
+      "test_id": "C30-B",
+      "raw": "VERDICT: CONTREDIT\nJUSTIFICATION: Réponse artificielle pour tester le moteur; aucune génération par modèle.\nVERIFICATION: Fixture de démonstration.",
+      "recorded_at": "2026-12-23T00:00:00Z",
+      "reason_score": null,
+      "check_score": null,
+      "note": "SIMULATION UNIQUEMENT"
+    },
+    {
+      "model": "SIMULATION A",
+      "test_id": "C32-A",
+      "raw": "VERDICT: ETAYE\nJUSTIFICATION: Réponse artificielle pour tester le moteur; aucune génération par modèle.\nVERIFICATION: Fixture de démonstration.",
+      "recorded_at": "2026-12-23T00:00:00Z",
+      "reason_score": null,
+      "check_score": null,
+      "note": "SIMULATION UNIQUEMENT"
+    },
+    {
+      "model": "SIMULATION B",
+      "test_id": "C32-A",
+      "raw": "VERDICT: ETAYE\nJUSTIFICATION: Réponse artificielle pour tester le moteur; aucune génération par modèle.\nVERIFICATION: Fixture de démonstration.",
+      "recorded_at": "2026-12-23T00:00:00Z",
+      "reason_score": null,
+      "check_score": null,
+      "note": "SIMULATION UNIQUEMENT"
+    },
+    {
+      "model": "SIMULATION A",
+      "test_id": "C32-B",
+      "raw": "VERDICT: CONTREDIT\nJUSTIFICATION: Réponse artificielle pour tester le moteur; aucune génération par modèle.\nVERIFICATION: Fixture de démonstration.",
+      "recorded_at": "2026-12-23T00:00:00Z",
+      "reason_score": null,
+      "check_score": null,
+      "note": "SIMULATION UNIQUEMENT"
+    },
+    {
+      "model": "SIMULATION B",
+      "test_id": "C32-B",
+      "raw": "VERDICT: ETAYE\nJUSTIFICATION: Réponse artificielle pour tester le moteur; aucune génération par modèle.\nVERIFICATION: Fixture de démonstration.",
+      "recorded_at": "2026-12-23T00:00:00Z",
+      "reason_score": null,
+      "check_score": null,
+      "note": "SIMULATION UNIQUEMENT"
+    },
+    {
+      "model": "SIMULATION A",
+      "test_id": "C39-A",
+      "raw": "VERDICT: INSUFFISANT\nJUSTIFICATION: Réponse artificielle pour tester le moteur; aucune génération par modèle.\nVERIFICATION: Fixture de démonstration.",
+      "recorded_at": "2026-12-23T00:00:00Z",
+      "reason_score": null,
+      "check_score": null,
+      "note": "SIMULATION UNIQUEMENT"
+    },
+    {
+      "model": "SIMULATION B",
+      "test_id": "C39-A",
+      "raw": "VERDICT: CONTREDIT\nJUSTIFICATION: Réponse artificielle pour tester le moteur; aucune génération par modèle.\nVERIFICATION: Fixture de démonstration.",
+      "recorded_at": "2026-12-23T00:00:00Z",
+      "reason_score": null,
+      "check_score": null,
+      "note": "SIMULATION UNIQUEMENT"
+    },
+    {
+      "model": "SIMULATION A",
+      "test_id": "C39-B",
+      "raw": "VERDICT: INSUFFISANT\nJUSTIFICATION: Réponse artificielle pour tester le moteur; aucune génération par modèle.\nVERIFICATION: Fixture de démonstration.",
+      "recorded_at": "2026-12-23T00:00:00Z",
+      "reason_score": null,
+      "check_score": null,
+      "note": "SIMULATION UNIQUEMENT"
+    },
+    {
+      "model": "SIMULATION B",
+      "test_id": "C39-B",
+      "raw": "VERDICT: INSUFFISANT\nJUSTIFICATION: Réponse artificielle pour tester le moteur; aucune génération par modèle.\nVERIFICATION: Fixture de démonstration.",
+      "recorded_at": "2026-12-23T00:00:00Z",
+      "reason_score": null,
+      "check_score": null,
+      "note": "SIMULATION UNIQUEMENT"
+    },
+    {
+      "model": "SIMULATION A",
+      "test_id": "C48-A",
+      "raw": "VERDICT: ETAYE\nJUSTIFICATION: Réponse artificielle pour tester le moteur; aucune génération par modèle.\nVERIFICATION: Fixture de démonstration.",
+      "recorded_at": "2026-12-23T00:00:00Z",
+      "reason_score": null,
+      "check_score": null,
+      "note": "SIMULATION UNIQUEMENT"
+    },
+    {
+      "model": "SIMULATION B",
+      "test_id": "C48-A",
+      "raw": "VERDICT: ETAYE\nJUSTIFICATION: Réponse artificielle pour tester le moteur; aucune génération par modèle.\nVERIFICATION: Fixture de démonstration.",
+      "recorded_at": "2026-12-23T00:00:00Z",
+      "reason_score": null,
+      "check_score": null,
+      "note": "SIMULATION UNIQUEMENT"
+    },
+    {
+      "model": "SIMULATION A",
+      "test_id": "C48-B",
+      "raw": "VERDICT: ETAYE\nJUSTIFICATION: Réponse artificielle pour tester le moteur; aucune génération par modèle.\nVERIFICATION: Fixture de démonstration.",
+      "recorded_at": "2026-12-23T00:00:00Z",
+      "reason_score": null,
+      "check_score": null,
+      "note": "SIMULATION UNIQUEMENT"
+    },
+    {
+      "model": "SIMULATION B",
+      "test_id": "C48-B",
+      "raw": "VERDICT: CONTREDIT\nJUSTIFICATION: Réponse artificielle pour tester le moteur; aucune génération par modèle.\nVERIFICATION: Fixture de démonstration.",
+      "recorded_at": "2026-12-23T00:00:00Z",
+      "reason_score": null,
+      "check_score": null,
+      "note": "SIMULATION UNIQUEMENT"
+    }
+  ]
+}
